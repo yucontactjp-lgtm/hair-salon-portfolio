@@ -1,0 +1,15 @@
+{
+  "name": "hair-salon-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LUMINE hair & spa（架空の美容室）コーポレートサイト — AIチャットボット付きポートフォリオ作品",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.104.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
